@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "641281337623",
+    "project_id": "gokulahealth-6d815",
+    "storage_bucket": "gokulahealth-6d815.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641281337623:android:95663a18c66dc22f8f2f52",
+        "android_client_info": {
+          "package_name": "com.example.gokulahealth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI237c-_9ay9Oz_GTzJBnN-XdnTXsRqt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

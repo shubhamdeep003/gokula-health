@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Milk Diary"
+        android:textSize="24sp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/etCowName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Cow Name"
+        android:layout_marginTop="20dp"/>
+
+    <EditText
+        android:id="@+id/etMorningMilk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Morning Milk (Liters)"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/etEveningMilk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Evening Milk (Liters)"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="12dp"/>
+
+    <Button
+        android:id="@+id/btnCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calculate Total Milk"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnVaccination"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vaccination"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/tvTotalMilk"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total Milk: 0 L"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
